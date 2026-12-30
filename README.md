@@ -1,6 +1,6 @@
 # 🤖 AlvinDocuments Chatbot System
 
-**Project Status:** Hoàn thành (Được phát triển cho Niên luận ngành Hệ thống Thông tin)
+**Project Status:** Hoàn thành 
 
 **Tóm tắt:** Hệ thống AlvinPDF Chatbot là một Ứng dụng Web (Web Application) sử dụng kiến trúc **Retrieval-Augmented Generation (RAG)** để phân tích, lập chỉ mục nội dung file PDF (Ví dụ: Tài liệu chuyên ngành, Quy tắc nhân sự) và cung cấp khả năng trả lời câu hỏi chính xác thông qua mô hình **Gemini**.
 
